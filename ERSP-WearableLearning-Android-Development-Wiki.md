@@ -27,7 +27,7 @@ The Android app features development process for ERSP students follows this work
 
 2. [Clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) your assigned branch into your machine for local development. 
 
-> Example: Francisco is an ERSP student who will be working on feature proposals for the WearableLearning Android platform. He has been assigned to the `dev-ersp-04172022-2` branch. As such, he cloned the `dev-ersp-04172022` branch locally into his machine for development.
+> Example: Francisco is an ERSP student who will be working on feature proposals for the WearableLearning Android platform. He has been assigned to the `dev-ersp-04172022-2` branch. As such, he cloned the `dev-ersp-04172022-2` branch locally into his machine for development.
 
 3. Once you've cloned your assigned ERSP development branch (e.g., `dev-ersp-04172022-2`), you can now write and commit WLApp code in your local development branch on your machine. Typically, you would be developing your code in [Android Studio](https://developer.android.com/studio) wherein you can use the Git features of Android Studio to work and sync with your assigned WLApp repository development branch.
 
