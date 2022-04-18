@@ -46,3 +46,27 @@ Some guidelines for effective code commit messages are as follows:
 * Succinctly describes any existing issues for the code commit
 
 > Example: [Francisco](https://github.com/franciscastro) needed to add a new `TextView` element in the app interface that displays information to the user. After he finishes adding the code to successfully implement this, he commits his changes to his development branch (`dev-ersp-04172022-2`) with the commit message: `Added the username TextView element to display the username on screen`.
+
+
+## Testing Games for WearableLearning Android App Development
+
+### Testing with provided test games
+
+The ERSP development branches have two (2) mock games that can be used for testing. These games can be found in the `res > raw` project directory of your assigned ERSP development branch:
+1. `game11.json` (Game PIN 11)
+2. `game12.json` (Game PIN 12)
+
+When testing the WLApp on the emulator, the above games can be tested by entering the respective game PINs (e.g., 11) on the `MainActivity` screen.
+
+### Testing with custom games
+
+For creating and testing your own custom games, you will have to create a new `.json` file with the naming format `game<PIN number>.json` (e.g., `game77.json`). Make sure to also place your JSON file in the `res > raw` project directory. Follow the format from the provided test games and populate the fields of your own custom games accordingly.
+
+You will also need to edit line 2 of `res > raw > data.json` to include the game PIN value of your custom game.
+
+
+## Testing Accounts for WearableLearning Android App Development
+
+### Testing with provided test accounts
+
+The ERSP development branches have three (3) mock accounts that can be used for testing. Note that WearableLearning has been built to not require accounts for playing games, so you do not need to log in with account credentials to playtest games. These mock accounts are located in the `data.json` file within the `res > raw` project directory of your assigned ERSP development branch. The playtest account details can be found within the `accounts` field of `data.json`.
