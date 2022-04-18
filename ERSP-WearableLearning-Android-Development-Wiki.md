@@ -16,7 +16,7 @@ As of 17 April 2022, there are four (4) key branches used for WearableLearning A
 3. [`dev-ersp-04172022-3`](https://github.com/wearable-learning-cloud-platform/wlcp-android-app/tree/dev-ersp-04172022-3)
 4. [`dev-ersp-04172022-4`](https://github.com/wearable-learning-cloud-platform/wlcp-android-app/tree/dev-ersp-04172022-4)
 
-Each ERSP student will be assigned to develop code on one of these ERSP development branches. Please get in touch with [Francisco Castro](https://github.com/franciscastro) to get your ERSP branch assignment.
+Each ERSP student will be assigned to develop code on one of these ERSP development branches. Please get in touch with [Dr. Francisco Castro](https://github.com/franciscastro) (fcastronorwo at umass dot edu) to get your ERSP branch assignment.
 
 
 ## ERSP WearableLearning Android App Development Process
@@ -50,7 +50,7 @@ Some guidelines for effective code commit messages are as follows:
 
 ## Testing Games for WearableLearning Android App Development
 
-## Setting up the Android emulator for testing
+### Setting up the Android emulator for testing
 
 For testing the WLApp in the Android Studio emulator, the following settings are typically used:
 1. Model: Pixel 5
@@ -75,4 +75,4 @@ You will also need to edit line 2 of `res > raw > data.json` to include the game
 
 ### Testing with provided test accounts
 
-The ERSP development branches have three (3) mock accounts that can be used for testing. Note that WearableLearning has been built to not require accounts for playing games, so you do not need to log in with account credentials to playtest games. These mock accounts are located in the `data.json` file within the `res > raw` project directory of your assigned ERSP development branch. The playtest account details can be found within the `accounts` field of `data.json`.
+The ERSP development branches have three (3) mock accounts that can be used for testing. Note that WearableLearning has been built to not require accounts for playing games, so you *do not* need to log in with account credentials to playtest games. These mock accounts are located in the `data.json` file within the `res > raw` project directory of your assigned ERSP development branch. The playtest account details can be found within the `accounts` field of `data.json`.
